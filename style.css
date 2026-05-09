@@ -1,0 +1,26 @@
+.loader-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+body{
+    background-color: rgb(255, 224, 229);
+
+}
+@keyframes spinanimate{
+    from{
+        transform: rotate(0deg);
+    }
+    to{
+        transform: rotate(360deg);
+    }
+}
+.loader{
+    height: 80px;
+    width: 80px;
+    border-radius: 50%;
+    border: 7px solid skyblue;
+    border-top: 7px solid blue;
+    animation: spinanimate 1s ease-in infinite ;
+}
